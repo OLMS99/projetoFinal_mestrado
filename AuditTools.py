@@ -1,36 +1,34 @@
 import math
 import numpy as np
 
-def proto_activation(x, proto_k, proto_conjunto):
-    avg_proto = np.mean(proto_conjunto)
-    denominator = proto_k - avg_proto
-    numerator = np.linalg.norm(x - proto_k)
-    return math.exp(-numerator/denominator)
-
-def normalized_proto_activation_set(x,proto_k, proto_conjunto):
-    act_proto_conjunto = []
-
-    for proto_l in proto_conjunto:
-        act_proto_conjunto.append(proto_activation(x,proto_l,proto_conjunto))
-
-    dom = sum(act_proto_conjunto)
-    return act_proto_conjunto/dom
-
-def local_loss():
-    pass
-
 def MDP_loss():
     pass
 
 #to be determined the fucntions \fi and \psi
 def rec_loss(x):
+#    total = 0
+#    for proto in x:
+#        total += np.linalg.norm(x - psi(fi(x)))
+#    return total
     pass
 
-def geo_loss(z,x):
+def Qza(z, a, tau_vector, prototype_conjunto):
+    #h_vector = []
+    #for prototype in prototype_conjunto:
+    #   h_vector.append(h(z, prototype, tau_vector[prototype]))
+    #
+    #matrix_Q = np.zeros()
+    #
+    #return (h_vector.dot()/sum(h_vector)
     pass
 
-def Qza(Q,z,a):
+def Qka(prototype, a):
+    #
+    #
     pass
 
-def h(z,q,tau):
+def h(z,q, tau):
+    #num = - np.linalg.norm(z - q)
+    #dom = 2*tau*tau
+    #return math.exp(num/dom)
     pass
